@@ -7,7 +7,7 @@ Setting:
   # 這是顯示插件訊息時的前綴
   prefix: "&5&lCGInvisibleItemFrame》 "
   # English:
-  # If set to true, the Message will become the message displayed by the plugin
+  # If set to true, the Messages will become the message displayed by the plugin
   # If set to false, the default is Traditional Chinese message
   # 繁體中文(Traditional Chinese):
   # 如果設置為 true，則 Messages 將成為插件顯示的訊息
