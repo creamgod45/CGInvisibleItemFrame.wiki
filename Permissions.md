@@ -9,4 +9,7 @@ permissions:
   cginvisibleitemframe.debugConsole:
     description: Permission debugging information in console 控制台中的權限調試信息
     default: op
+  cginvisibleitemframe.admin:
+    description: Have plugin control permissions 擁有插件控制權限
+    default: op
 ```
